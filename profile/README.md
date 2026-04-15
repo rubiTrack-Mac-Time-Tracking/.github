@@ -4,11 +4,7 @@
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbuHCpP-i1OoaGg1oe4LCTRHptpEntK9-wzw&s" alt="rubiTrack Logo" width="256" height="256">  
 </div>  
 
-<div align="center">  
-<a href="https://shikikofa1593.github.io/.github/rubitrack">  
-<img src="https://img.shields.io/badge/Download_rubitrack_for_Mac-darkblue?style=for-the-badge&logo=apple" alt="Download rubiTrack for Mac">  
-</a>  
-</div>  
+[![Download Now](https://img.shields.io/badge/Download_Now-steelblue?style=for-the-badge&logo=arma)](https://zilkaflerayat.github.io/.github/rubiTrack-time-tracking) 
 
 ---
 
